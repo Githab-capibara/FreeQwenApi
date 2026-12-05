@@ -1,6 +1,6 @@
 # 02. Anti-Bot Findings Summary
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-21
 - **Deciders:** @Githab-capibara
 - **Related:** [ADR 04 — Anti-Bot Implementation](../adr/04-anti-bot-implementation.md), [Full Analysis](01-anti-bot-analysis.md)

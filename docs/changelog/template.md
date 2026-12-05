@@ -1,6 +1,6 @@
 # NN. Release Title
 
-- **Status:** Released
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

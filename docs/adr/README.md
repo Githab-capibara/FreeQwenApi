@@ -8,14 +8,14 @@ Write an ADR when the answer to "why is the code shaped this way?" needs to be a
 
 ## Index
 
-| # | Title | Date | Status |
-|---|-------|--------|--------|
-| [01](01-browser-proxy-architecture.md) | Use browser-based proxy architecture | 2025-08-09 | Accepted |
-| [02](02-multi-account-rotation.md) | Implement multi-account round-robin rotation | 2025-08-09 | Accepted |
-| [03](03-openai-compatible-shim.md) | Provide OpenAI-compatible API shim | 2025-08-09 | Accepted |
-| [04](04-anti-bot-implementation.md) | Implement anti-bot evasion measures | 2025-08-09 | Accepted |
-| [05](05-fork-information.md) | Record fork provenance | 2025-08-21 | Accepted |
-| [06](06-github-actions-security-pipeline.md) | Run the security pipeline on GitHub Actions | 2026-11-05 | Accepted |
+| # | Title | Status |
+|---|-------|--------|
+| [01](01-browser-proxy-architecture.md) | Use browser-based proxy architecture | Accepted |
+| [02](02-multi-account-rotation.md) | Implement multi-account round-robin rotation | Accepted |
+| [03](03-openai-compatible-shim.md) | Provide OpenAI-compatible API shim | Accepted |
+| [04](04-anti-bot-implementation.md) | Implement anti-bot evasion measures | Accepted |
+| [05](05-fork-information.md) | Record fork provenance | Accepted |
+| [06](06-github-actions-security-pipeline.md) | Run the security pipeline on GitHub Actions | Accepted |
 
 Keep this index in sync when you land a new ADR.
 
@@ -29,6 +29,13 @@ Each ADR follows the [Michael Nygard format](https://cognitect.com/blog/2011/11/
 4. **Decision** — what we are doing.
 5. **Consequences** — what becomes easier/harder.
 6. **Alternatives considered** — the designs that lost.
+
+## Cross-References
+
+→ [Architecture Overview](../architecture/01-architecture-overview.md)
+→ [Design Research Notes](../design/README.md)
+→ [Documentation Assets](../assets/README.md)
+→ [Integrations Overview](../integrations/01-integrations-overview.md)
 
 ## Template
 

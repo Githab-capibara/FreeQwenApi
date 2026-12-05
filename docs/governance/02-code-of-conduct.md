@@ -1,6 +1,6 @@
 # 02. Code of Conduct
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-23
 - **Deciders:** @Githab-capibara
 - **Related:** [docs/README.md](../README.md)

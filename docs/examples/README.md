@@ -26,6 +26,16 @@ This directory contains usage example documentation for the FreeQwenApi Qwen AI 
 | `direct-api/fetch-example.js` | Native fetch without SDK |
 | `direct-api/axios-example.js` | Axios-based request |
 | `file-upload/upload-example.js` | File upload example |
+| `streaming-test.js` | SSE time-to-first-chunk measurement |
+| `test-features.js` | Smoke test for `t2t` / `t2i` / `t2v` |
+| `test-video-polling.js` | Server vs client video polling |
+
+### Integration Configs (in `/examples/`)
+
+| Path | Purpose |
+|------|---------|
+| `hermes/config-snippet.yaml` | Hermes Agent custom provider snippet |
+| `litellm/qwen_litellm.yaml` | LiteLLM bridge config for this proxy |
 
 ### Python Examples (in `/examples/`)
 
@@ -52,7 +62,19 @@ npm start
 # Then run examples
 npm run example:simple
 npm run example:stream
+npm run example:streaming-test
+
+# Ad-hoc checks (no npm alias)
+node examples/test-features.js
+node examples/test-video-polling.js
 ```
+
+## Cross-References
+
+→ [Node.js Examples](01-nodejs-examples.md)
+→ [Python Examples](02-python-examples.md)
+→ [Integrations Overview](../integrations/01-integrations-overview.md)
+→ [Scripts and Tests](../reference/04-scripts-and-tests.md)
 
 ## Template
 

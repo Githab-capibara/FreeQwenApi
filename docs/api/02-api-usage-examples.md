@@ -1,6 +1,6 @@
 # 02. API Usage Examples
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-25
 - **Deciders:** @Githab-capibara
 

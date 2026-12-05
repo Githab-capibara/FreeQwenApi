@@ -1,6 +1,6 @@
 # 02. Image and Video Generation Guide
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-25
 - **Deciders:** @Githab-capibara
 
@@ -414,10 +414,10 @@ Run built-in test scripts:
 
 ```bash
 # Test all three generation types (chat, image, video)
-npm run test:features
+node examples/test-features.js
 
 # Compare server-side and client-side polling for video
-npm run test:video-polling
+node examples/test-video-polling.js
 ```
 
 ---

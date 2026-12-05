@@ -4,9 +4,12 @@
 > Text, Qwen 3.7 models, files, Open WebUI, Hermes/LiteLLM, and now image and video generation via Qwen Chat.
 
 [![ForgetMeAI](https://img.shields.io/badge/ForgetMeAI-t.me%2Fforgetmeai-blue?link=https://t.me/forgetmeai)](https://t.me/forgetmeai)
-[![API](https://img.shields.io/badge/API-OpenAI--compatible-green)]()
+[![API](https://img.shields.io/badge/API-OpenAI--compatible-green)](docs/api/01-api-endpoints-reference.md)
 [![Qwen](https://img.shields.io/badge/Qwen-Chat-purple)](https://chat.qwen.ai)
+[![Docs](https://img.shields.io/badge/docs-docs%2FREADME-blue)](docs/README.md)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Githab-capibara/FreeQwenApi?style=flat&logo=github)](https://github.com/Githab-capibara/FreeQwenApi/stargazers)
+[![Contributors](https://img.shields.io/github/contributors/Githab-capibara/FreeQwenApi?style=flat&logo=github)](https://github.com/Githab-capibara/FreeQwenApi/graphs/contributors)
 [![Discord](https://img.shields.io/badge/Discord-Join-blue?link=https://discord.gg/forgetmeai)](https://discord.gg/forgetmeai)
 [![Website](https://img.shields.io/badge/Website-forgetmeai-blue?link=https://forgetmeai.com)](https://forgetmeai.com)
 [![CI](https://github.com/Githab-capibara/FreeQwenApi/actions/workflows/ci.yml/badge.svg)](https://github.com/Githab-capibara/FreeQwenApi/actions/workflows/ci.yml)

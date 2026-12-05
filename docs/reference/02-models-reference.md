@@ -1,6 +1,6 @@
 # 02. Models Reference
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-25
 - **Deciders:** @Githab-capibara
 

@@ -1,6 +1,6 @@
 # NN. Issue Title
 
-- **Status:** Open | Resolved
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

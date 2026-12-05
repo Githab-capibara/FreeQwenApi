@@ -1,6 +1,6 @@
 # NN. Guide Title
 
-- **Status:** Active
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

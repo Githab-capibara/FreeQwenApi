@@ -23,6 +23,12 @@ Each design document follows the research note format:
 - **Feeds into:** docs/...
 ```
 
+## Cross-References
+
+→ [ADR Index](../adr/README.md)
+→ [Architecture Overview](../architecture/01-architecture-overview.md)
+→ [Integrations Overview](../integrations/01-integrations-overview.md)
+
 ## Template
 
 Use [`template.md`](template.md) as a starting point for new design documents.

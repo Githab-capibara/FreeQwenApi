@@ -1,29 +1,34 @@
 # NN. Title in present-tense imperative
 
-- **Status:** Proposed | Active | Deprecated | Superseded by NN
+- **Status:** Proposed | Accepted | Deprecated | Superseded by ADR-NN
 - **Date:** YYYY-MM-DD
-- **Deciders:** GitHub handles
-- **Related:** issue/PR/ADR links
+- **Deciders:** GitHub handles of people who agreed to the decision
+- **Related:** issue/PR/ADR links that this decision depends on or supersedes
 
 ## Context
 
-What forces are at play? What makes this document necessary?
+What forces are at play? What makes this decision non-obvious? Two or
+three short paragraphs. Avoid restating background that is already in
+the linked docs — link instead.
 
-## Decision / Purpose
+## Decision
 
-What are we doing? Stated affirmatively, in the present tense.
+What are we doing? Stated affirmatively, in the present tense. Keep
+this section short; the reasoning lives in Context, the trade-offs in
+Consequences.
 
 ## Consequences
 
-- **Easier:** what this unlocks.
-- **Harder:** what this constrains.
+- **Easier:** what this decision unlocks.
+- **Harder:** what this decision constrains.
 - **Given up:** capabilities or flexibility we explicitly walk away from.
+- **Migration:** if applicable, what existing code/config has to change
+  and on what timeline.
 
 ## Alternatives considered
 
-- **Option A:** one-line description. Rejected because ...
-- **Option B:** one-line description. Rejected because ...
+- **Option A:** one-line description. Rejected because …
+- **Option B:** one-line description. Rejected because …
 
-## References
-
-- Links to related documents.
+(Do not list options you did not actually consider. An ADR is a record,
+not a literature survey.)

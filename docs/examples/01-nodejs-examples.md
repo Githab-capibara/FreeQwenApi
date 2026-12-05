@@ -1,6 +1,6 @@
 # 01. Node.js Examples
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-25
 - **Deciders:** @Githab-capibara
 
@@ -222,10 +222,12 @@ console.log(result.file_id);
 
 ## Test Scripts
 
+Ad-hoc scripts under `/examples/`. No `test:*` npm aliases — run with `node`.
+
 ### Feature Test (Text, Image, Video)
 
 ```bash
-npm run test:features
+node examples/test-features.js
 ```
 
 Tests all three generation modes:
@@ -236,16 +238,30 @@ Tests all three generation modes:
 ### Video Polling Comparison
 
 ```bash
-npm run test:video-polling
+node examples/test-video-polling.js
 ```
 
-Compares server-side polling (`wait: true`) vs client-side polling (`GET /api/tasks/status/:taskId`).
+Compares server-side polling (`waitForCompletion: true`) vs client-side polling (`GET /api/tasks/status/:taskId`).
 
 ### Streaming Test
 
 ```bash
-node examples/streaming-test.js
+npm run example:streaming-test
+# or: node examples/streaming-test.js
 ```
+
+Sends a chat request and measures time-to-first-chunk / inter-chunk gaps on SSE.
+
+---
+
+## Integration Configs
+
+| Path | Purpose |
+|------|---------|
+| `examples/hermes/config-snippet.yaml` | Custom provider block for Hermes Agent |
+| `examples/litellm/qwen_litellm.yaml` | LiteLLM bridge config against this proxy |
+
+See [Integrations Overview](../integrations/01-integrations-overview.md).
 
 ---
 
@@ -254,3 +270,4 @@ node examples/streaming-test.js
 - [Python Examples](02-python-examples.md)
 - [API Reference](../api/README.md)
 - [Quick Start](../guides/01-quick-start-guide.md)
+- [Scripts and Tests](../reference/04-scripts-and-tests.md)

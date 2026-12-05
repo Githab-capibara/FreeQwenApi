@@ -1,6 +1,6 @@
 # 01. Architecture Overview
 
-- **Status:** Draft
+- **Status:** Proposed
 - **Date:** 2026-08-24
 - **Deciders:** @Githab-capibara
 

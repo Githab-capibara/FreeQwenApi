@@ -1,6 +1,6 @@
 # NN. Security Analysis Title
 
-- **Status:** Active | Resolved | Superseded by NN
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

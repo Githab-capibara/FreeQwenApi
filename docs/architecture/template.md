@@ -1,6 +1,6 @@
 # NN. Architecture Decision / Component Description
 
-- **Status:** Proposed | Active | Deprecated | Superseded by NN
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

@@ -1,6 +1,6 @@
 # 01. Release Notes
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-24
 - **Deciders:** @Githab-capibara
 

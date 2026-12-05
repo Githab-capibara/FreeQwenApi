@@ -1,6 +1,6 @@
 # NN. Asset Title
 
-- **Status:** Active | Deprecated
+- **Status:** Proposed | Accepted | Deprecated | Superseded by NN
 - **Date:** YYYY-MM-DD
 - **Deciders:** GitHub handles
 - **Related:** links

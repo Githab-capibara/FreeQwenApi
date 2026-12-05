@@ -1,6 +1,6 @@
 # 03. Model Sync Summary
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-09-22
 - **Deciders:** @Githab-capibara
 - **Generated:** 2026-06-05T13:56:59.888Z

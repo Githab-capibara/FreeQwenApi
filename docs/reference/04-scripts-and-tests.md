@@ -157,6 +157,18 @@ Non-interactive account addition.
 
 ---
 
+## Example Scripts
+
+Ad-hoc scripts in `/examples/` for manual API checks (no npm alias unless noted).
+
+| Script | Run | What It Tests |
+|--------|-----|---------------|
+| `examples/test-features.js` | `node examples/test-features.js` | All three generation modes: `t2t`, `t2i`, `t2v` |
+| `examples/test-video-polling.js` | `node examples/test-video-polling.js` | Server-side vs client-side video polling (`waitForCompletion`) |
+| `examples/streaming-test.js` | `npm run example:streaming-test` | SSE chunk timing on `/api/chat` |
+
+---
+
 ## Test Suite
 
 All tests are in `/tests/` at the project root.

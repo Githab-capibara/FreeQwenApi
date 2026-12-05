@@ -1,6 +1,6 @@
 # 06. Anti-Bot Improvements Implementation Notes
 
-- **Status:** Active
+- **Status:** Accepted
 - **Date:** 2026-08-21
 - **Deciders:** @Githab-capibara
 - **Related:** [ADR 04](../adr/04-anti-bot-implementation.md), [Security Summary](../security/02-anti-bot-summary.md)
